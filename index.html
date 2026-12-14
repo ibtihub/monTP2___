@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr-ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA VI</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Police Google -->
+     <link rel="stylesheet" href="https://fonts.googleapis.com">
+     <link rel="stylesheet" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Grand Theft Auto VI</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#presentation">Présentation<a>
+            <a href="#personnages">Personnages</a>
+            <a href="#univers">Univers</a>
+            <a href="#galerie">Galerie</a>
+        </nav>
+        <a href="#" class="github">Voir sur GitHub Pages</a>
+    </header>
+
+    <main>
+        <!-- Section 1 : ACCUEIL -->
+        <section id="accueil" class="accueil">
+            <h2>Bienvenue à Vice City</h2>
+            <p>Grand Theft Auto VI</p>
+        </section>
+
+        <!-- Section 2 : PRESENTATION -->
+        <section id="presentation">
+            <h2>Présentation de GTA 6</h2>
+            <p>Treize ans qu'on ronge notre frein. Depuis que Rockstar a lâché les premières images officielles de Grand Theft Auto VI, la planète entière a passé les vidéos au microscope pour tenter d'en arracher le moindre pixel d'information. Et pour cause, on parle d’un des jeux les plus attendus de la décennie.</p>
+
+                <h2>Information clés</h2>
+                <table>
+                    <tr>
+                        <th>Élément</th>
+                        <th>Détail</th>
+                    </tr>
+
+                    <tr>
+                        <td>Date de sortie</td>
+                        <td>19 novembre 2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Développeur</td>
+                        <td>Rockstar Games</td>
+                    </tr>
+
+                    <tr>
+                        <td>Plateformes</td>
+                        <td>PlayStation 5 (incluant la PS5 Pro) et Xbox Series X|S</td>
+                    </tr>
+                </table>
+
+        </section>
+
+        <!-- Section 3 : PERSONNAGES -->
+        <section id="personnages">
+            <h2>Les personnages</h2>
+
+            <div class="personnages">
+
+                <div class="carte">
+                    <img src="images/Lucia.jpg" alt="Lucia">
+                    <h3>Lucia</h3>
+                    <p>Lucia a grandi aux côtés de sa mère, originaire de Liberty City, qui rêvait là-bas d'une vie meilleure. Aujourd'hui, c'est Lucia qui veut réaliser son rêve, non pas en comptant sur la chance ou le hasard, mais grâce à des décisions calculées. « Plus que tout, Lucia veut la belle vie dont sa mère rêve depuis ses années passées à Liberty City. Mais plutôt que de miser sur des chimères, Lucia prend les choses en main elle-même. »</p>
+                </div>
+
+                <div class="carte">
+                    <img src="images/Jason.png" alt="Jason">
+                        <h3>Jason</h3>
+                        <p>Comme on l’a dit, Jason Duval est l'un des deux protagonistes de GTA 6 avec Lucia Caminos. Rockstar le résume en une seule phrase : « Jason veut une vie simple, mais elle ne cesse de se compliquer pour lui. » Autrement dit, tout indique que Jason n’a pas réellement choisi cette vie de hors-la-loi.Contrairement à Lucia qui se rebelle activement contre sa situation, Jason donne d'emblée l'impression de quelqu'un qui n'a rien demandé et qui se fait pourtant constamment rattraper par le crime. C'est justement ce conflit intérieur, entre l'envie d'une vie tranquille et la réalité de sa condition de criminel à Leonida, qui fait avancer son personnage.
+</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Section 4 : GALERIE -->
+         <section id="galerie">
+            <h2>Galerie de photos</h2>
+            <div class="galerie">
+                <figure class="photo-survol">
+                    <img src="images/image-gta6-1.webp" alt="Image de GTA VI">
+
+                    <img class="apercu" src="images/image-gta6-1.webp" alt="Aperçu agrandi">
+                </figure>
+
+                 <figure class="photo-survol">
+                <img src="images/image-gta6-2.avif" alt="Image de GTA VI">
+                 <img class="apercu" src="images/image-gta6-2.avif" alt="Aperçu agrandi">
+                 </figure>
+
+                  <figure class="photo-survol">
+                <img src="images/image-gta6-3.webp" alt="Image de GTA VI">
+                <img class="apercu" src="images/image-gta6-3.webp" alt="Aperçu agrandi">
+                </figure>
+            </div>
+
+            <h2>Bande-annonce</h2>
+
+            <iframe 
+            src="https://www.youtube.com/embed/i06GMloD_qA?si=FuqajaCNPur70g8A"
+            title="Bande-annonce de GTA VI"
+            allowfullscreen>
+            </iframe>
+
+            <h2>Votre avis sur GTA VI</h2>
+
+            <form>
+                <label for="personnage">Quel personnage préférez-vous ?</label>
+
+                <select id="personnage" name="personnage">
+                    <option>Lucia</option>
+                    <option>Jason</option>
+                </select>
+
+                <label for="avis">Que pensez-vous du jeu ?</label>
+
+                <textarea id="avis" name="avis"></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+         </section>
+    </main>
+
+    <footer>
+        <p>2026 - Site sur Grand Theft Auto VI</p>
+
+        <div class="references">
+            <a href="https://www.redbull.com/fr-fr/gta-6-histoire">Présentation</a>
+            <a href="https://www.redbull.com/ch-fr/gta-6-lucia-caminos-infos">Lucia</a>
+            <a href="https://www.redbull.com/fr-fr/gta-6-jason-duval-infos">Jason</a>
+        </div>
+
+        <div class="icones">
+            <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-x"></ion-icon></a>
+        </div>
+    </footer>
+
+    <!-- Icônes Ionicons -->
+     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    
+</body>
+</html>
